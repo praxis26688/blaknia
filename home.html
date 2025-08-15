@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLAKNIA - Gaming Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <!-- Welcome Animation -->
+    <div class="welcome-container">
+        <div class="welcome-text">WELCOME</div>
+        <div class="blaknia-text">BLAKNIA</div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="menu-btn">
+            <div class="menu-btn__burger"></div>
+        </div>
+        <div class="logo">BLAKNIA</div>
+        <div class="user-icon" id="userIcon">
+            <i class="fas fa-user"></i>
+        </div>
+        <div class="login-dropdown" id="loginDropdown">
+            <h3>Login</h3>
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+            <button>Login</button>
+        </div>
+		<div class="sidebar" id="sidebar">
+    <div class="close-btn" id="closeBtn">×</div>
+    <ul>
+        <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+        <!-- other menu items -->
+    </ul>
+</div>
+    </header>
+
+    <!-- Sidebar Menu -->
+    <div class="sidebar" id="sidebar">
+        <ul>
+            <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="#"><i class="fas fa-envelope"></i> Contact</a></li>
+            <li><a href="#"><i class="fab fa-youtube"></i> YouTube</a></li>
+            <li><a href="#"><i class="fas fa-comments"></i> Group Chat</a></li>
+            <li><a href="#"><i class="fas fa-images"></i> Gallery</a></li>
+            <li><a href="#"><i class="fas fa-fire"></i> Trending</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+        <!-- Featured Games Slider -->
+        <section class="featured-games">
+            <h2 class="section-title">New Releases</h2>
+            <div class="game-slider" id="gameSlider">
+                <!-- Slides will be added by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="search-container">
+                <input type="text" class="search-bar" placeholder="Search games..." id="searchBar">
+                <i class="fas fa-search search-icon"></i>
+            </div>
+
+            <!-- Search Results -->
+            <div class="search-results" id="searchResults">
+                <!-- Results will be displayed here -->
+            </div>
+
+            <!-- Popular Games -->
+            <h2 class="section-title">Popular Games</h2>
+            <div class="popular-games" id="popularGames">
+                <!-- Game cards will be added by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Next Page Button -->
+        <div class="next-page">
+            <button class="next-btn">Next Page</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">BLAKNIA</div>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-discord"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="copyright">
+            &copy; 2023 BLAKNIA Gaming Portal. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+</html>
